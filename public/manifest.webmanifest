@@ -1,0 +1,16 @@
+{
+  "name": "GrowthFuel",
+  "short_name": "GrowthFuel",
+  "description": "A practical food, activity, and wellness tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    { "src": "./icons/growthfuel-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/growthfuel-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/growthfuel-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
